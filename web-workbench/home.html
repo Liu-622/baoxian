@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="点一下旧教程里的原句，看看今天该怎么做。">
+  <title>保鲜 · 点查旧教程</title>
+  <link rel="stylesheet" href="/home.css?v=1">
+  <script src="/home.js?v=1" defer></script>
+</head>
+<body>
+  <header class="top shell">
+    <a class="brand" href="/" aria-label="保鲜首页"><span class="brand-mark" aria-hidden="true">保</span>保鲜</a>
+    <nav aria-label="导航">
+      <a href="/install" class="install">安装插件</a>
+    </nav>
+  </header>
+  <main class="shell">
+    <section class="intro">
+      <h1>旧教程，<br class="compact">今天还能照着做吗？</h1>
+      <p>点一下黄色原句，看看今天该怎么做。</p>
+    </section>
+    <section class="desk" aria-label="原句点查">
+      <div class="desk-top" role="group" aria-label="换个案例">
+        <button type="button" class="case" data-case="obsidian" aria-pressed="true" aria-controls="obsidian">软件许可</button>
+        <button type="button" class="case" data-case="compose" aria-pressed="false" aria-controls="compose">安装命令</button>
+      </div>
+      <div class="pair">
+        <div class="source">
+          <article class="example" id="obsidian" data-date="2022-12-26">
+            <p class="meta"><time datetime="2022-12-26">2022 年</time> · <a href="https://v2ex.com/t/904698" target="_blank" rel="noopener noreferrer">V2EX 原帖</a></p>
+            <h2>公司用 Obsidian 要买许可吗？</h2>
+            <button class="quote" type="button" aria-controls="answer" aria-expanded="false">对于那些拥有两名及以上员工的公司或组织，以商业目的使用 Obsidian 的话，则需要购买商用许可证。</button>
+          </article>
+          <article class="example" id="compose" data-date="2020-12-09" hidden>
+            <p class="meta"><time datetime="2020-12-09">2020 年</time> · <a href="https://lucienshui.github.io/blog/posts/shu_mei_pai_an_zhuang_docker_he_docker_compose/" target="_blank" rel="noopener noreferrer">Lucien 的教程</a></p>
+            <h2>在树莓派上安装 Docker Compose</h2>
+            <button class="quote" type="button" aria-controls="answer" aria-expanded="false"><code>pip install docker-compose</code></button>
+          </article>
+        </div>
+        <section class="reading" id="answer" aria-label="核验结果" aria-busy="false">
+          <div id="placeholder" class="waiting" aria-hidden="true">
+            <span class="probe">⌕</span>
+            <span>今天怎么做？</span>
+          </div>
+          <p id="status" class="status" role="status"></p>
+          <div id="result" hidden>
+            <div class="result-top"><span class="badge" id="badge"></span><time id="effective"></time></div>
+            <p class="conclusion" id="conclusion"></p>
+            <div class="result-actions">
+              <button type="button" class="small-btn" id="show-evidence" aria-expanded="false" aria-controls="evidence">查看依据</button>
+              <button type="button" class="small-btn" id="copy">复制补注</button>
+              <span id="copy-status" role="status"></span>
+            </div>
+            <ul class="evidence" id="evidence" hidden></ul>
+            <textarea id="draft" aria-label="作者补注" readonly hidden></textarea>
+          </div>
+          <button class="small-btn" type="button" id="retry" hidden>重试</button>
+        </section>
+      </div>
+    </section>
+    <div class="next">
+      <a class="primary" href="/workbench?new=1">查自己的教程 <span aria-hidden="true">›</span></a>
+      <a class="secondary" href="/workbench">试试整篇核验</a>
+    </div>
+    <noscript><p>请启用 JavaScript 后点查原句。</p></noscript>
+  </main>
+</body>
+</html>

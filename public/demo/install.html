@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>保鲜 · 浏览器插件安装</title>
+  <link rel="stylesheet" href="./demo.css">
+</head>
+<body>
+  <header class="bar">
+    <div class="wrap bar-inner">
+      <a href="./index.html" class="brand"><span class="mark" aria-hidden="true">保</span> 保鲜</a>
+      <nav aria-label="作品资料"><a href="./index.html">返回体验</a><a href="./audit.html">实测记录</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <article class="prose">
+      <h1>在知乎原页点查</h1>
+      <p>支持 Edge 和 Chrome。联网核验需要 Node.js 18+ 和你自己的 DeepSeek API 密钥。</p>
+      <!-- ZIP_DOWNLOAD -->
+      <ol>
+        <li>解压作品包，进入包含 <code>package.json</code> 的文件夹。</li>
+        <li>复制 <code>.env.example</code> 为 <code>.env.local</code>，填写 <code>MODEL_API_KEY</code>，再运行 <code>node start.mjs --open</code>。</li>
+        <li>打开 <code>edge://extensions</code> 或 <code>chrome://extensions</code>，启用开发人员模式，选择“加载解压缩的扩展”，选中 <code>extension</code> 文件夹。</li>
+        <li>打开或刷新一篇知乎教程，点击“点查原句”，选择一句规则或操作说明。</li>
+      </ol>
+      <p>整篇核验也可以从本地首页打开。浏览器扩展默认连接 <code>http://127.0.0.1:8731</code>。</p>
+    </article>
+  </main>
+</body>
+</html>

@@ -1,0 +1,49 @@
+{
+  "manifest_version": 3,
+  "name": "保鲜 · 旧教程就地核验",
+  "version": "1.5.1",
+  "key": "MIIBIDANBgkqhkiG9w0BAQEFAAOCAQ0AMIIBCAKCAQEAqANmIhcdgKJx/5OhJ10vN/8h01FJ+l92CCggiyWYl9G0neek8VX0U1sKqjDew9L1Ikb9S1wm9qqnbUfgsPu9A84iyMAbwe+ilSPIWH26rHbmNBx/DktgkUgpY1IMhFyqr5m/RchjOGTopb60wK4OvTsPRAek4NAWoflKGHOUrIrq0p1dbLv8VhMgapEK/Ht5VEAB3FsgL2g0ClGiNk5x1clbnlxlNzv2pZjD9Dw4QIIczdkWuMojt8ZgyV9gyNSbQr+/xRMG6zuovmGbowN7rylEt5ZHeZXU2N86xUlM1Prs6ti5DazVtkZ72eLZjREcrqYjLEnXHzR9Phj/+K+mfQIBAw==",
+  "description": "在知乎回答页点一句话就地核验：今天还成不成立、你的情况是否适用、官方依据在哪。",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1/*",
+    "http://localhost/*",
+    "https://www.zhihu.com/*",
+    "https://zhuanlan.zhihu.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "保鲜"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.zhihu.com/*",
+        "https://zhuanlan.zhihu.com/*"
+      ],
+      "js": [
+        "time-view.js",
+        "half-life.js",
+        "content.js",
+        "pointcheck.js"
+      ],
+      "css": [
+        "content.css",
+        "pointcheck.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}

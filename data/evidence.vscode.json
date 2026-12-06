@@ -1,0 +1,196 @@
+{
+ "product": "VS Code",
+ "product_aliases": [
+  "vscode",
+  "VS Code",
+  "VSCode",
+  "Visual Studio Code",
+  "code.visualstudio.com"
+ ],
+ "is_simulated": false,
+ "coverage_note": "证据库聚焦 VS Code 在 Windows 上的安装方式（User/System/ZIP）、安装目录、PATH 配置与更新机制。证据来自 VS Code 官方文档站，链接可直接打开核对（文档 URL 追加 .md 可取得 Markdown 原文）。",
+ "data_cutoff_date": "2026-11-19",
+ "evidence": [
+  {
+   "id": "ev_vscode_setup_types",
+   "title": "在 Windows 上安装 VS Code：User setup / System setup / ZIP（官方文档）",
+   "url": "https://code.visualstudio.com/docs/setup/windows",
+   "source_type": "官方文档（当前生效）",
+   "excerpt": "Visual Studio Code is available for Windows through a user installer, a system installer, and a ZIP archive. The User setup is the recommended installation for most people because it does not require administrator permissions and supports smoother background updates.",
+   "excerpt_zh": "VS Code 在 Windows 上提供三种形式：用户级安装包（User setup）、系统级安装包（System setup）和 ZIP 压缩包。官方推荐大多数人使用 User setup，因为它不需要管理员权限，并且后台更新更顺畅。",
+   "keywords": [
+    "安装",
+    "install",
+    "安装包",
+    "installer",
+    "User setup",
+    "System setup",
+    "ZIP",
+    "管理员",
+    "administrator",
+    "权限",
+    "推荐",
+    "windows"
+   ],
+   "excerpt_type": "verbatim",
+   "excerpt_origin": "official_page",
+   "excerpt_zh_type": "translation",
+   "excerpt_zh_origin": "ours",
+   "collected_at": "2026-11-26",
+   "verified_at": "2026-11-26",
+   "published_at": "",
+   "effective_at": ""
+  },
+  {
+   "id": "ev_vscode_install_path",
+   "title": "VS Code 用户级安装目录与 PATH 配置（官方文档）",
+   "url": "https://code.visualstudio.com/docs/setup/windows",
+   "source_type": "官方文档（当前生效）",
+   "excerpt": "By default, the User setup installs VS Code under C:\\Users\\{Username}\\AppData\\Local\\Programs\\Microsoft VS Code . Tip Setup adds Visual Studio Code to your %PATH% environment variable.",
+   "excerpt_zh": "默认情况下，User Setup 会把 VS Code 安装到 C:\\Users\\{用户名}\\AppData\\Local\\Programs\\Microsoft VS Code。提示：安装程序会把 VS Code 加入 %PATH% 环境变量。",
+   "keywords": [
+    "目录",
+    "路径",
+    "安装位置",
+    "PATH",
+    "环境变量",
+    "code --version",
+    "code .",
+    "命令行",
+    "终端",
+    "手动添加",
+    "配置"
+   ],
+   "correction_note": "原摘录保留了 markdown 反引号并拼了两句；本轮改成页面渲染后的原文（含代码块前后的空格）。",
+   "excerpt_type": "verbatim",
+   "excerpt_origin": "official_page",
+   "excerpt_zh_type": "translation",
+   "excerpt_zh_origin": "ours",
+   "collected_at": "2026-11-26",
+   "verified_at": "2026-11-26",
+   "published_at": "",
+   "effective_at": ""
+  },
+  {
+   "id": "ev_vscode_enterprise_deploy",
+   "title": "VS Code 面向受管设备的企业部署（官方文档）",
+   "url": "https://code.visualstudio.com/docs/setup/windows",
+   "source_type": "官方文档（当前生效）",
+   "excerpt": "For an organization-managed rollout, follow Deploy to managed devices to choose the installation scope, configure policies, and validate a pilot.",
+   "excerpt_zh": "面向组织统一分发的场景，应按官方「部署到受管设备」文档选择安装范围、配置策略并先做试点验证。",
+   "keywords": [
+    "企业",
+    "组织",
+    "批量",
+    "统一",
+    "部署",
+    "deploy",
+    "策略",
+    "policy",
+    "受管",
+    "managed",
+    "试点"
+   ],
+   "excerpt_type": "verbatim",
+   "excerpt_origin": "official_page",
+   "excerpt_zh_type": "translation",
+   "excerpt_zh_origin": "ours",
+   "collected_at": "2026-11-26",
+   "verified_at": "2026-11-26",
+   "published_at": "",
+   "effective_at": ""
+  }
+ ],
+ "rules": [
+  {
+   "id": "rule_vscode_admin",
+   "match_any": [
+    "管理员.{0,10}(权限|运行|身份)",
+    "需要.{0,6}管理员",
+    "以管理员",
+    "administrator"
+   ],
+   "require_terms": [
+    [
+     "安装",
+     "install",
+     "安装包"
+    ]
+   ],
+   "status": "conditional_change",
+   "evidence_ids": [
+    "ev_vscode_setup_types"
+   ],
+   "conclusion": "部分条件下变化。是否需要管理员权限取决于你选哪种安装包：官方推荐的 User setup（用户级）**不需要**管理员权限；只有 System setup（系统级，装到 Program Files、对所有用户生效）才需要管理员权限。",
+   "impact": "如果你是个人电脑自己用，直接下 User setup 即可，不必找管理员；公司电脑若要对所有用户生效或统一分发，才需要 System setup 和管理员权限。",
+   "affected_users": "使用 System setup（系统级安装）或企业统一分发的用户",
+   "revision": {
+    "revised": "下载 VS Code 时注意区分两种安装包：**User setup（用户级，官方推荐）不需要管理员权限**，装在当前用户目录下、后台更新更顺畅；**System setup（系统级）**对所有用户生效、需要管理员权限。个人使用选 User setup 即可（截至 2026-11）。",
+    "open_questions": []
+   }
+  },
+  {
+   "id": "rule_vscode_path",
+   "match_any": [
+    "手动.{0,8}(添加|配置).{0,8}(PATH|环境变量)",
+    "自己.{0,6}配置.{0,6}环境变量",
+    "需要.{0,8}(添加|加入).{0,6}PATH",
+    "把.{0,10}加入.{0,6}(PATH|环境变量)"
+   ],
+   "require_terms": [
+    [
+     "PATH",
+     "环境变量"
+    ]
+   ],
+   "status": "confirmed_change",
+   "evidence_ids": [
+    "ev_vscode_install_path"
+   ],
+   "conclusion": "已确认与官方不同。按当前官方文档，Windows 安装程序会**自动**把 VS Code 加入 %PATH% 环境变量，不需要手动配置。旧教程里「还要自己去系统设置里添加环境变量」的步骤已不必要。",
+   "impact": "你可以跳过手动配置环境变量这一步。安装完只需重启终端，运行 code --version 验证即可；若命令仍不可用，再检查是否重启了终端。",
+   "affected_users": "所有 Windows 用户",
+   "revision": {
+    "revised": "安装程序会自动把 VS Code 加入 %PATH% 环境变量，**无需手动配置**。安装完成后重启终端，运行 `code --version` 验证，然后在任意目录执行 `code .` 即可用 VS Code 打开该目录（截至 2026-11）。",
+    "open_questions": []
+   }
+  },
+  {
+   "id": "rule_vscode_install_dir",
+   "match_any": [
+    "AppData.{0,20}(Programs|VS Code)",
+    "C:\\\\Program Files.{0,20}VS Code",
+    "安装目录",
+    "安装位置",
+    "装在"
+   ],
+   "require_terms": [
+    [
+     "目录",
+     "位置",
+     "路径",
+     "AppData",
+     "Program Files"
+    ]
+   ],
+   "status": "still_supported",
+   "evidence_ids": [
+    "ev_vscode_install_path"
+   ],
+   "conclusion": "当前证据仍支持。用户级安装（User setup）的默认目录仍是 C:\\Users\\{用户名}\\AppData\\Local\\Programs\\Microsoft VS Code，与官方文档一致。",
+   "impact": "原文说明的安装位置仍然准确，可据此查找安装文件。",
+   "affected_users": "使用 User setup 的 Windows 用户",
+   "revision": null
+  }
+ ],
+ "verified_at": "2026-11-26",
+ "verification_method": "抓取 code.visualstudio.com 官方文档，逐字核对 excerpt。",
+ "field_legend": {
+  "excerpt": "官方页面逐字原文",
+  "excerpt_zh": "我们的中文翻译，非官方文案",
+  "collected_at": "抓取日期",
+  "verified_at": "逐字核对日期",
+  "published_at": "官方发布日期",
+  "effective_at": "生效日期"
+ }
+}

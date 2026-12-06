@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>保鲜 · 旧教程时效核验</title>
+  <link rel="stylesheet" href="/style.css?v=claim-conditions">
+  <link rel="stylesheet" href="/point.css?v=freshness">
+  <script src="/app.js?v=1.5.1" defer></script>
+  <script src="/point.js?v=freshness" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="保鲜首页"><span class="logo">保鲜</span><span class="tag">旧教程时效核验</span></a>
+    <nav class="nav" aria-label="核验方式">
+      <a class="nav-btn" href="/demo/index.html">免安装体验</a>
+      <button type="button" class="nav-btn active" data-view="full" aria-pressed="true">整篇核验</button>
+      <button type="button" class="nav-btn" data-view="point" aria-pressed="false">单句核验</button>
+      <a class="nav-btn" href="/half-life.html">知识半衰期 ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="viewFull" class="view">
+      <div class="hero">
+        <div class="hero-copy">
+          <h1>这篇旧教程，<br>今天还能用吗？</h1>
+          <p class="sub">用官方资料逐句核验，看看哪些说法仍适用、哪些条件已经变了。</p>
+          <div class="sample-picker">
+            <p class="field-label" id="sampleLabel">示例文章</p>
+            <div id="sampleChoices" class="sample-choices" role="group" aria-labelledby="sampleLabel"></div>
+          </div>
+        </div>
+        <form id="verifyForm" class="input-card">
+          <label class="field-label" for="articleInput">教程正文</label>
+          <textarea id="articleInput" rows="6" placeholder="粘贴知乎回答或软件教程正文…" required></textarea>
+          <details class="metadata">
+            <summary>补充文章链接或发表日期</summary>
+            <div class="opt-row">
+              <div class="opt-col"><label class="field-label" for="urlInput">文章链接</label><input id="urlInput" type="url" placeholder="https://www.zhihu.com/…"></div>
+              <div class="opt-col"><label class="field-label" for="dateInput">发表日期</label><input id="dateInput" type="date"></div>
+            </div>
+          </details>
+          <div class="actions">
+            <button id="verifyBtn" type="submit" class="btn primary">核验整篇</button>
+            <button id="clearArticle" type="button" class="btn ghost">粘贴自己的文章</button>
+          </div>
+          <p class="coverage" id="coverageLine" role="status"></p>
+          <p id="errorBox" class="error-box" role="alert" hidden></p>
+        </form>
+      </div>
+
+      <section id="result" class="results" aria-labelledby="resultTitle" hidden>
+        <header class="results-head">
+          <div><p id="resultMeta" class="result-meta"></p><h2 id="resultTitle">核验结果</h2></div>
+          <a class="method-link" href="/half-life.html">保鲜度怎么算 ↗</a>
+        </header>
+        <p id="coverageBar" class="coverage-bar" role="status"></p>
+        <details id="coverageDetails" class="coverage-bar" hidden>
+          <summary>查看核验明细</summary>
+          <ul></ul>
+        </details>
+        <div class="layout">
+          <section class="article-card" aria-labelledby="articleTitle">
+            <h3 id="articleTitle">文章原文</h3>
+            <article id="articlePane" class="article-pane"></article>
+          </section>
+          <section class="results-column" aria-labelledby="cardTitle">
+            <h3 id="cardTitle">逐句核验</h3>
+            <div id="filters" class="filters" role="group" aria-label="按核验结论筛选"></div>
+            <div id="cardPane" class="card-pane"></div>
+          </section>
+        </div>
+      </section>
+    </section>
+
+    <section id="viewPoint" class="view" hidden>
+      <div class="pc-hero">
+        <h1>单句核验</h1>
+        <p class="sub">粘贴教程，点一句查看当前结论、官方引文和保鲜度。</p>
+        <div id="pcInputCard" class="input-card">
+          <label class="field-label" for="pcArticle">教程正文</label>
+          <textarea id="pcArticle" placeholder="粘贴知乎回答或软件教程正文…"></textarea>
+          <label class="field-label point-date" for="pcDate">发表日期 <span class="opt">选填</span></label>
+          <input id="pcDate" type="date">
+          <div class="actions">
+            <button type="button" id="pcStart" class="btn primary">开始点查</button>
+            <button type="button" id="pcSample" class="btn ghost">加载当前示例</button>
+          </div>
+          <p class="coverage" id="pcCaps"></p>
+        </div>
+        <div id="pcStage" class="pc-stage" hidden>
+          <div class="pc-toolbar">
+            <span class="pc-state">点正文里的一句话</span>
+            <button type="button" id="pcReedit" class="btn link small">换一篇</button>
+          </div>
+          <article id="pcArticleBox" class="pc-article"></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="pcTip" class="bx-tip2" role="dialog" aria-label="单句核验结果" aria-live="polite"></div>
+  <div id="pcHint" class="pc-hint"></div>
+</body>
+</html>

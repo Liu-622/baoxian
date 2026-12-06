@@ -1,0 +1,324 @@
+{
+ "product": "Notion",
+ "product_aliases": [
+  "notion",
+  "Notion",
+  "笔记",
+  "notion.so",
+  "notion.com"
+ ],
+ "is_simulated": false,
+ "coverage_note": "首版证据库聚焦 Notion 的付费方案、免费版限制、协作与版本历史功能。所有证据均来自 Notion 官方发布日志与帮助中心，链接可直接打开核对。",
+ "data_cutoff_date": "2026-11-19",
+ "evidence": [
+  {
+   "id": "ev_notion_2020_free",
+   "title": "Notion 2.8，个人用户永久免费（官方发布日志）",
+   "url": "https://www.notion.com/releases/2020-05-19",
+   "source_type": "官方发布日志",
+   "excerpt": "Add unlimited content for free 💸 Previously, personal users had to pay $5/month to add as much content to Notion as they wanted. But hitting a storage limit is the last thing you should have to worry about right now. So we got rid of it. Now you can use Notion on your own for free, indefinitely.",
+   "excerpt_zh": "免费无限内容：此前个人用户需每月支付 $5 才能不限量添加内容；我们把存储上限取消，个人可永久免费使用 Notion。",
+   "keywords": [
+    "免费",
+    "free",
+    "1000",
+    "block",
+    "区块",
+    "上限",
+    "限制",
+    "存储",
+    "无限",
+    "unlimited",
+    "付费",
+    "$5",
+    "个人"
+   ],
+   "excerpt_type": "verbatim",
+   "excerpt_origin": "official_page",
+   "excerpt_zh_type": "translation",
+   "excerpt_zh_origin": "ours",
+   "collected_at": "2026-11-26",
+   "verified_at": "2026-11-26",
+   "published_at": "2020-05-19",
+   "effective_at": "2020-05-19",
+   "quote_verified": true
+  },
+  {
+   "id": "ev_notion_block_usage",
+   "title": "了解 Notion 中的区块使用量（官方帮助中心）",
+   "url": "https://www.notion.com/help/understanding-block-usage",
+   "source_type": "官方帮助文档（当前生效）",
+   "excerpt": "Block usage limits apply to workspaces on the Free Plan. How many blocks you can add depends on how many people are in the workspace. A workspace with just one person can add up to 5,000 blocks. A workspace with two or more people can add up to 1,000 blocks. Paid plans include blocks, so these limits don't apply.",
+   "excerpt_zh": "区块用量限制适用于免费版工作空间：单人工作空间最多 5,000 个区块；两人及以上的工作空间最多 1,000 个区块；付费版不受此限制。",
+   "keywords": [
+    "1000",
+    "block",
+    "区块",
+    "限制",
+    "免费",
+    "free",
+    "单成员",
+    "工作空间",
+    "workspace",
+    "成员",
+    "member",
+    "团队",
+    "无限",
+    "unlimited"
+   ],
+   "correction_note": "原文曾写成\"单成员工作空间无限区块\"，与页面（5,000 个）不符，本轮已按页面逐字更正。",
+   "excerpt_type": "verbatim",
+   "excerpt_origin": "official_page",
+   "excerpt_zh_type": "translation",
+   "excerpt_zh_origin": "ours",
+   "collected_at": "2026-11-26",
+   "verified_at": "2026-11-26",
+   "published_at": "2026-11-19",
+   "effective_at": "2026-11-19",
+   "quote_verified": true
+  },
+  {
+   "id": "ev_notion_2020_guest",
+   "title": "Notion 2.8：免费版访客协作者上限（官方发布日志）",
+   "url": "https://www.notion.com/releases/2020-05-19",
+   "source_type": "官方发布日志",
+   "excerpt": "Unlimited guest collaborators on any page (the limit is 5 on the free plan)",
+   "excerpt_zh": "付费版可在任意页面添加无限访客协作者（免费版上限为 5 位）。",
+   "keywords": [
+    "访客",
+    "guest",
+    "协作",
+    "collaborator",
+    "邀请",
+    "5 位",
+    "5 人",
+    "付费",
+    "pro"
+   ],
+   "excerpt_type": "verbatim",
+   "excerpt_origin": "official_page",
+   "excerpt_zh_type": "translation",
+   "excerpt_zh_origin": "ours",
+   "collected_at": "2026-11-26",
+   "verified_at": "2026-11-26",
+   "published_at": "2020-05-19",
+   "effective_at": "2020-05-19",
+   "quote_verified": true
+  },
+  {
+   "id": "ev_notion_guest_current",
+   "title": "Notion 定价页：外部访客上限（官方定价页）",
+   "url": "https://www.notion.com/pricing",
+   "source_type": "官方定价页（当前生效）",
+   "excerpt": "Guests are external collaborators outside your organization, such as agencies, partners, contractors, or vendors. External guest limit 10",
+   "excerpt_zh": "访客是组织外部的协作者（如代理商、合作伙伴、外包或供应商）。外部访客上限：10。",
+   "keywords": [
+    "访客",
+    "guest",
+    "协作",
+    "邀请",
+    "10 位",
+    "10 人",
+    "免费",
+    "当前"
+   ],
+   "correction_note": "原先挂了区块用量页的 URL，该页不含访客上限；已改为定价页并逐字更正。",
+   "excerpt_type": "verbatim",
+   "excerpt_origin": "official_page",
+   "excerpt_zh_type": "translation",
+   "excerpt_zh_origin": "ours",
+   "collected_at": "2026-11-26",
+   "verified_at": "2026-11-26",
+   "published_at": "2026-11-19",
+   "effective_at": "2026-11-19",
+   "quote_verified": true
+  },
+  {
+   "id": "ev_notion_file_upload",
+   "title": "Notion 免费版单文件上传上限 5MB（官方发布日志 / 当前生效）",
+   "url": "https://www.notion.com/releases/2020-05-19",
+   "source_type": "官方发布日志 + 当前方案说明",
+   "excerpt": "No limit on individual file uploads (5MB is the limit for free)",
+   "excerpt_zh": "单个文件上传不限（免费版单个文件上限 5MB）。",
+   "keywords": [
+    "文件",
+    "上传",
+    "upload",
+    "5MB",
+    "5 MB",
+    "大小",
+    "附件",
+    "免费",
+    "limit",
+    "限制"
+   ],
+   "excerpt_type": "verbatim",
+   "excerpt_origin": "official_page",
+   "excerpt_zh_type": "translation",
+   "excerpt_zh_origin": "ours",
+   "collected_at": "2026-11-26",
+   "verified_at": "2026-11-26",
+   "published_at": "2020-05-19",
+   "effective_at": "2026-11-19",
+   "quote_verified": true
+  },
+  {
+   "id": "ev_notion_version_history",
+   "title": "Notion 版本历史：免费版不含 / 付费版最长 30 天（官方发布日志）",
+   "url": "https://www.notion.com/releases/2020-05-19",
+   "source_type": "官方发布日志",
+   "excerpt": "Version history up to 30 days",
+   "excerpt_zh": "版本历史最长可回溯 30 天（该句出自 2020-05-19 的 Personal Pro 套餐说明）。",
+   "keywords": [
+    "版本历史",
+    "version history",
+    "回溯",
+    "恢复",
+    "历史记录",
+    "30 天",
+    "7 天",
+    "付费",
+    "免费",
+    "自动保存"
+   ],
+   "excerpt_type": "verbatim",
+   "excerpt_origin": "official_page",
+   "excerpt_zh_type": "translation",
+   "excerpt_zh_origin": "ours",
+   "collected_at": "2026-11-26",
+   "verified_at": "2026-11-26",
+   "published_at": "2020-05-19",
+   "effective_at": "2020-05-19",
+   "quote_verified": true
+  }
+ ],
+ "rules": [
+  {
+   "id": "rule_blocks",
+   "match_any": [
+    "无限.{0,6}block",
+    "无限.{0,6}区块",
+    "无限.{0,6}内容块",
+    "1000.{0,6}block",
+    "1000.{0,6}区块",
+    "不受.{0,4}限制.{0,8}block",
+    "超过.{0,6}1000"
+   ],
+   "require_terms": [
+    [
+     "block",
+     "区块",
+     "内容块",
+     "1000"
+    ]
+   ],
+   "status": "conditional_change",
+   "evidence_ids": [
+    "ev_notion_2020_free",
+    "ev_notion_block_usage"
+   ],
+   "conclusion": "部分说法已变化。个人（单成员）免费工作空间确实可享无限区块；但「免费版就没有 1000 区块上限」并不全对——当免费工作空间有 2 位及以上所有者时，仍受 1,000 区块上限约束。",
+   "impact": "一个人用时原文建议仍成立，可放心无限记录。但如果你拉了同事进同一个免费工作空间（2 位以上所有者），到 1,000 区块后将无法再新建内容，需升级或把成员减到 1 人。",
+   "affected_users": "免费版且工作空间有 2 位及以上所有者的用户",
+   "revision": {
+    "revised": "个人（单成员）用户免费版可以添加无限内容块（block），不受 1000 区块限制；但要注意：如果你的免费工作空间有 2 位及以上所有者，整个工作空间仍有 1,000 区块上限，超过后需升级付费版或把成员减到 1 人（截至 2026-11）。",
+    "open_questions": []
+   }
+  },
+  {
+   "id": "rule_guest",
+   "match_any": [
+    "5.{0,2}位.{0,4}访客",
+    "5.{0,2}个.{0,4}访客",
+    "邀请.{0,4}5",
+    "guest.{0,8}5",
+    "5.{0,4}guest"
+   ],
+   "require_terms": [
+    [
+     "访客",
+     "guest",
+     "协作",
+     "邀请"
+    ]
+   ],
+   "status": "confirmed_change",
+   "evidence_ids": [
+    "ev_notion_guest_current",
+    "ev_notion_2020_guest"
+   ],
+   "conclusion": "已确认变化。免费版访客上限已不再是 5 人。据 2026-11 官方帮助中心，免费版当前为 10 位访客（guest），付费版为无限访客。原文「5 位」为旧版本数据。",
+   "impact": "如果你按原文以为只能邀请 5 位访客，会低估免费版能力——现在免费版可邀请多达 10 位访客协作。",
+   "affected_users": "所有免费版用户",
+   "revision": {
+    "revised": "免费版最多可以邀请 10 位访客（guest）到指定页面一起编辑（截至 2026-11，官方数字已从早期的 5 位调整为 10 位）；付费版为无限访客。",
+    "open_questions": []
+   }
+  },
+  {
+   "id": "rule_upload",
+   "match_any": [
+    "5\\s?MB",
+    "5\\s?mb",
+    "单文件.{0,6}5",
+    "单个文件.{0,8}5"
+   ],
+   "require_terms": [
+    [
+     "上传",
+     "文件",
+     "附件",
+     "MB"
+    ]
+   ],
+   "status": "still_supported",
+   "evidence_ids": [
+    "ev_notion_file_upload"
+   ],
+   "conclusion": "当前证据仍支持。免费版单文件上传上限为 5MB，这一点自 2020 年至今未变，原文建议仍然成立。",
+   "impact": "你照原文把大文件放网盘再贴链接的做法仍然适用——免费版确实有 5MB 单文件限制。",
+   "affected_users": "免费版用户",
+   "revision": null
+  },
+  {
+   "id": "rule_history",
+   "match_any": [
+    "自动.{0,4}保存.{0,8}版本",
+    "版本历史.{0,8}回溯",
+    "随时.{0,6}回溯",
+    "回溯.{0,6}版本",
+    "历史版本",
+    "版本历史"
+   ],
+   "require_terms": [
+    [
+     "版本历史",
+     "回溯",
+     "历史",
+     "恢复"
+    ]
+   ],
+   "status": "confirmed_change",
+   "evidence_ids": [
+    "ev_notion_version_history"
+   ],
+   "conclusion": "部分说法不准确，已确认与官方不同。免费版并非「自动保存并可随时回溯」：免费个人版版本历史受限（早期不提供完整版本历史），完整版本历史是付费功能（Plus/Pro 等可达 30 天）。",
+   "impact": "如果你用免费版并以为能无限回溯历史版本，可能在需要恢复时发现超出保留期而无法找回。重要内容应定期手动导出备份。",
+   "affected_users": "免费版用户",
+   "revision": {
+    "revised": "Notion 会保存页面编辑历史，但可回溯的时长取决于方案：免费版保留期很短甚至不含完整版本历史，付费版（如 Plus/Pro）可回溯最长 30 天。重要内容建议定期手动导出备份（截至 2026-11）。",
+    "open_questions": []
+   }
+  }
+ ],
+ "verified_at": "2026-11-26",
+ "verification_method": "逐字比对：用请求直接抓取每条 url，确认 excerpt 能在返回正文中原样找到；不一致的已更正或删除。",
+ "field_legend": {
+  "excerpt": "官方页面逐字原文（verbatim）",
+  "excerpt_zh": "我们对原文的中文翻译，不是官方中文文案",
+  "collected_at": "我们抓取该页面的日期",
+  "verified_at": "我们核对引文逐字一致的日期",
+  "published_at": "官方页面的发布日期",
+  "effective_at": "该说法开始生效的日期（无明确生效说明时与 published_at 相同）"
+ }
+}

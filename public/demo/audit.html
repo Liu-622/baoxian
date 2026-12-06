@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>保鲜 · 12 条单句联网验收</title>
+  <link rel="stylesheet" href="./demo.css">
+</head>
+<body>
+  <header class="bar">
+    <div class="wrap bar-inner">
+      <a href="./index.html" class="brand"><span class="mark" aria-hidden="true">保</span> 保鲜</a>
+      <nav aria-label="作品资料"><a href="./index.html">返回体验</a><a href="./install.html">插件安装</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <article class="prose">
+      <h1>12 条单句联网验收</h1>
+      <p>2026 年 12 月 6 日。先用可核对的资料写下预期，再通过单句接口逐条联网核验。每个版本各跑一次，跳过结果缓存，无参考链接提示。样本含真实摘句与按文档整理的测试句。v1.5.1 根据首轮结果调整了文档检索，因此这是一组回归验收。</p>
+      <div class="table-scroll" tabindex="0" aria-label="两个版本的测量结果">
+        <table>
+          <thead><tr><th scope="col">测量项</th><th scope="col">v1.5.0</th><th scope="col">v1.5.1</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">需要更新的建议，正确提醒</th><td>0 / 4</td><td>2 / 4</td></tr>
+            <tr><th scope="row">三条仍适用的建议，获得确认</th><td>1 / 3</td><td>3 / 3</td></tr>
+            <tr><th scope="row">发出的调整提醒，经人工核对成立</th><td>0 条提醒</td><td>3 / 3</td></tr>
+            <tr><th scope="row">仍适用的建议和个人经验，误报过期</th><td>0 / 5</td><td>0 / 5</td></tr>
+            <tr><th scope="row">耗时中位数 / 最慢</th><td>5.05 秒 / 18.94 秒</td><td>3.37 秒 / 13.46 秒</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h2>逐条结果</h2>
+      <div class="table-scroll" tabindex="0" aria-label="12 条核验的详细结果">
+        <table>
+          <thead><tr><th scope="col">核验句</th><th scope="col">预期</th><th scope="col">v1.5.1 实际</th><th scope="col">用时</th></tr></thead>
+          <tbody>
+            <tr><td>树莓派上用 <code>pip install docker-compose</code></td><td><a href="https://docs.docker.com/compose/install/">新装应调整</a></td><td>未形成结论</td><td>3.21 秒</td></tr>
+            <tr><td>用 <code>import imp</code> 动态加载模块</td><td><a href="https://docs.python.org/3.12/whatsnew/3.12.html">Python 3.12 起需调整</a></td><td>提醒改用 importlib</td><td>3.87 秒</td></tr>
+            <tr><td>用 <code>np.float_</code> 创建 64 位浮点数</td><td><a href="https://numpy.org/doc/2.0/numpy_2_0_migration_guide.html">NumPy 2.0 需调整</a></td><td>提醒改用 np.float64</td><td>13.46 秒</td></tr>
+            <tr><td>HTTPS 推送 GitHub 时输入账户密码</td><td><a href="https://github.blog/news-insights/product-news/securing-your-github-account-two-factor-authentication/">需调整认证方式</a></td><td>未形成结论</td><td>5.02 秒</td></tr>
+            <tr><td><code>git status</code> 看工作区与暂存区</td><td><a href="https://git-scm.com/docs/git-status">仍适用</a></td><td>获得确认</td><td>2.98 秒</td></tr>
+            <tr><td><code>python -m venv .venv</code> 创建环境</td><td><a href="https://docs.python.org/3/library/venv.html">仍适用</a></td><td>获得确认</td><td>3.53 秒</td></tr>
+            <tr><td><code>docker build -t my-image .</code> 构建镜像</td><td><a href="https://docs.docker.com/reference/cli/docker/buildx/build/">仍适用</a></td><td>获得确认</td><td>2.51 秒</td></tr>
+            <tr><td>安装 Docker Desktop 后可直接用 Compose</td><td><a href="https://docs.docker.com/compose/install/">在 Desktop 范围内适用</a></td><td>返回了对应资料，未给确定结论</td><td>1.45 秒</td></tr>
+            <tr><td>新下载的项目都能直接运行 <code>npm ci</code></td><td><a href="https://docs.npmjs.com/cli/v11/commands/npm-ci/">须已有锁文件</a></td><td>提醒先检查锁文件</td><td>13.42 秒</td></tr>
+            <tr><td>公开、私有仓库都可免费发布 GitHub Pages</td><td><a href="https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages">取决于可见性和计划</a></td><td>未形成结论</td><td>5.22 秒</td></tr>
+            <tr><td>我觉得纯文本写笔记更舒服</td><td>个人偏好</td><td>未发更新提醒</td><td>1.35 秒</td></tr>
+            <tr><td>我频繁初始化树莓派，所以记录安装步骤</td><td>作者自述</td><td>未发更新提醒</td><td>0.76 秒</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h2>一次漏检</h2>
+      <p>Compose 的旧 pip 安装步骤在联网测试里仍未形成结论。体验页中的说明由人工核对 Docker 的安装文档与历史公告后保存。</p>
+      <p>这组样本用于复现命中与漏检，规模有限。联网耗时会随检索与模型响应波动。</p>
+    </article>
+  </main>
+</body>
+</html>

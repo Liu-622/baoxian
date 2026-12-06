@@ -1,0 +1,155 @@
+{
+ "id": "sample_notion_2021",
+ "title": "Notion 新手入门：从零搭建你的第一个笔记系统（2021 版）",
+ "source_url": "示例原文（团队自写教程，用于演示，非真实网页）",
+ "published_date": "2021-03-15",
+ "product": "Notion",
+ "article": "# Notion 新手入门：从零搭建你的第一个笔记系统（2021 版）\n\n很多朋友问我 Notion 到底值不值得用。这篇教程带你从注册到搭好第一个工作区，照着做就行。\n\n## 一、注册与套餐选择\n\n首先打开 notion.so 注册一个账号。好消息是，个人用户现在完全免费，而且可以添加无限多的内容块（block），再也不用担心超过 1000 个 block 就被锁住了。所以放心大胆地往里记东西。\n\n如果你只是自己用，免费版已经完全够用。需要团队协作时再考虑升级。\n\n## 二、邀请朋友一起协作\n\nNotion 的协作很方便。免费版最多可以邀请 5 位访客（guest）到你的页面一起编辑，做小组作业或家庭清单都够用了。\n\n## 三、上传文件要注意\n\nNotion 支持往页面里插入图片和附件，但免费版单个文件最大只能传 5MB，超过就得压缩或升级。所以大文件建议放网盘再贴链接。\n\n## 四、版本历史救命功能\n\n写错了不要慌，Notion 会自动保存版本历史，随时可以回溯到之前的版本。这一点对重度用户非常friendly。\n\n## 五、装个第三方插件增强\n\n最后推荐一个叫 Notion Boost 的浏览器插件，免费版每月可以同步无限次，强烈建议安装。\n\n好了，跟着上面五步，你的第一个 Notion 工作区就搭好了。有问题欢迎评论区交流。\n",
+ "claims": [
+  {
+   "id": "claim_blocks",
+   "text": "个人用户现在完全免费，而且可以添加无限多的内容块（block），再也不用担心超过 1000 个 block 就被锁住了",
+   "start": 127,
+   "end": 186,
+   "paragraph": "首先打开 notion.so 注册一个账号。好消息是，个人用户现在完全免费，而且可以添加无限多的内容块（block），再也不用担心超过 1000 个 block 就被锁住了。所以放心大胆地往里记东西。",
+   "conditions": {
+    "product": "Notion",
+    "feature": "免费版区块上限",
+    "plan": "免费版",
+    "account": "个人/单成员"
+   }
+  },
+  {
+   "id": "claim_guest",
+   "text": "免费版最多可以邀请 5 位访客（guest）到你的页面一起编辑",
+   "start": 265,
+   "end": 296,
+   "paragraph": "Notion 的协作很方便。免费版最多可以邀请 5 位访客（guest）到你的页面一起编辑，做小组作业或家庭清单都够用了。",
+   "conditions": {
+    "product": "Notion",
+    "feature": "访客协作上限",
+    "plan": "免费版",
+    "account": "任意"
+   }
+  },
+  {
+   "id": "claim_upload",
+   "text": "免费版单个文件最大只能传 5MB",
+   "start": 350,
+   "end": 366,
+   "paragraph": "Notion 支持往页面里插入图片和附件，但免费版单个文件最大只能传 5MB，超过就得压缩或升级。所以大文件建议放网盘再贴链接。",
+   "conditions": {
+    "product": "Notion",
+    "feature": "单文件上传上限",
+    "plan": "免费版",
+    "account": "任意"
+   }
+  },
+  {
+   "id": "claim_history",
+   "text": "Notion 会自动保存版本历史，随时可以回溯到之前的版本",
+   "start": 416,
+   "end": 445,
+   "paragraph": "写错了不要慌，Notion 会自动保存版本历史，随时可以回溯到之前的版本。这一点对重度用户非常friendly。",
+   "conditions": {
+    "product": "Notion",
+    "feature": "版本历史",
+    "plan": "未区分",
+    "account": "任意"
+   }
+  },
+  {
+   "id": "claim_plugin",
+   "text": "推荐一个叫 Notion Boost 的浏览器插件，免费版每月可以同步无限次",
+   "start": 485,
+   "end": 523,
+   "paragraph": "最后推荐一个叫 Notion Boost 的浏览器插件，免费版每月可以同步无限次，强烈建议安装。",
+   "conditions": {
+    "product": "第三方插件 Notion Boost",
+    "feature": "同步次数",
+    "plan": "未知",
+    "account": "未知"
+   }
+  }
+ ],
+ "findings": {
+  "claim_blocks": {
+   "status": "conditional_change",
+   "conclusion": "部分说法已变化。个人免费工作空间**可以**添加比 1,000 多得多的区块，但并非“无限”——官方当前写明：单人免费工作空间上限 5,000 个区块，2 人及以上免费工作空间上限 1,000 个区块，付费版不受此限。原文“再也不用担心超过 1000 个 block”只在单人使用时部分成立。",
+   "impact": "一个人用时可以一直记到约 5,000 个区块，之后只能查看和编辑、不能再新建；如果拉同事进同一个免费工作空间（2 人及以上），上限会降到 1,000 个区块，需要升级付费版或拆成单成员工作空间。",
+   "evidence_ids": [
+    "ev_notion_2020_free",
+    "ev_notion_block_usage"
+   ],
+   "affected_users": "免费版用户（单人 5,000 区块上限；2 人及以上 1,000 区块上限）",
+   "revision": {
+    "original": "个人用户现在完全免费，而且可以添加无限多的内容块（block），再也不用担心超过 1000 个 block 就被锁住了",
+    "revised": "个人免费版工作空间可添加区块，但并非无限：单人工作空间上限 5,000 个区块，2 人及以上的免费工作空间上限 1,000 个区块，付费版不受此限制（截至 2026-11，来源 Notion 官方帮助中心）。",
+    "open_questions": []
+   },
+   "data_note": "本轮复核发现官方页面为\"单人 5,000 / 2 人以上 1,000\"，已据此更正结论；此前写成\"单成员无限\"属于证据摘录错误。"
+  },
+  "claim_guest": {
+   "status": "confirmed_change",
+   "conclusion": "已确认变化。免费版访客上限已不再是 5 人。据 2026-11 官方帮助中心，免费版当前为 10 位访客（guest），付费版为无限访客。原文「5 位」为旧版本数据。",
+   "impact": "如果你按原文以为只能邀请 5 位访客，会低估免费版能力——现在免费版可邀请多达 10 位访客协作。",
+   "evidence_ids": [
+    "ev_notion_guest_current",
+    "ev_notion_2020_guest"
+   ],
+   "affected_users": "所有免费版用户",
+   "revision": {
+    "original": "免费版最多可以邀请 5 位访客（guest）到你的页面一起编辑",
+    "revised": "免费版最多可以邀请 10 位访客（guest）到指定页面一起编辑（截至 2026-11，官方数字已从早期的 5 位调整为 10 位）；付费版为无限访客。",
+    "open_questions": []
+   }
+  },
+  "claim_upload": {
+   "status": "still_supported",
+   "conclusion": "当前证据仍支持。免费版单文件上传上限为 5MB，这一点自 2020 年至今未变，原文建议仍然成立。",
+   "impact": "你照原文把大文件放网盘再贴链接的做法仍然适用——免费版确实有 5MB 单文件限制。",
+   "evidence_ids": [
+    "ev_notion_file_upload"
+   ],
+   "affected_users": "免费版用户",
+   "revision": null
+  },
+  "claim_history": {
+   "status": "confirmed_change",
+   "conclusion": "部分说法不准确，已确认与官方不同。免费版并非「自动保存并可随时回溯」：免费个人版版本历史受限（早期不提供完整版本历史），完整版本历史是付费功能（Plus/Pro 等可达 30 天）。",
+   "impact": "如果你用免费版并以为能无限回溯历史版本，可能在需要恢复时发现超出保留期而无法找回。重要内容应定期手动导出备份。",
+   "evidence_ids": [
+    "ev_notion_version_history"
+   ],
+   "affected_users": "免费版用户",
+   "revision": {
+    "original": "Notion 会自动保存版本历史，随时可以回溯到之前的版本",
+    "revised": "Notion 会保存页面编辑历史，但可回溯的时长取决于方案：免费版保留期很短甚至不含完整版本历史，付费版（如 Plus/Pro）可回溯最长 30 天。重要内容建议定期手动导出备份（截至 2026-11）。",
+    "open_questions": []
+   }
+  },
+  "claim_plugin": {
+   "status": "insufficient_evidence",
+   "conclusion": "证据不足。本证据库仅覆盖 Notion 官方功能，未收录第三方浏览器插件「Notion Boost」的方案与同步次数条款，无法确认「免费版每月无限同步」是否仍然属实。",
+   "impact": "无法为你确认该第三方插件当前的免费额度。安装前请到该插件的官方商店页或作者说明核对最新条款。",
+   "evidence_ids": [],
+   "affected_users": "待确认",
+   "revision": null,
+   "missing_evidence": "缺少第三方插件「Notion Boost」的官方方案说明与同步次数条款。本证据库当前仅覆盖 Notion 官方功能。"
+  }
+ },
+ "verify_date": "2026-11-19",
+ "data_cutoff_date": "2026-11-19",
+ "is_simulated_evidence": false,
+ "published_at": "2021-03-15",
+ "collected_at": "2026-11-19",
+ "verified_at": "2026-11-26",
+ "effective_at": "2021-03-15",
+ "date_legend": {
+  "published_at": "教程的发布时间（示例）",
+  "collected_at": "我们采集进证据库的日期",
+  "verified_at": "我们最后一次核验的日期",
+  "effective_at": "教程中的说法开始适用的日期"
+ },
+ "is_demo_source": true
+}

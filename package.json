@@ -1,0 +1,28 @@
+{
+  "name": "baoxian",
+  "version": "1.5.1",
+  "description": "保鲜 · 旧教程核验工具 —— 把几年前的软件教程逐句核对：哪里变了、对你有什么影响、官方依据在哪",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node start.mjs --open",
+    "start:nokey": "node start.mjs --no-env",
+    "test": "node scripts/check-extract.js",
+    "check:extract": "node scripts/check-extract.js",
+    "check:live": "node scripts/check-live.js",
+    "check:extension": "node scripts/check-extension.mjs",
+    "check:reading": "node scripts/check-reading.mjs",
+    "check:claim": "node scripts/check-claim-v2.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {},
+  "keywords": [
+    "知乎黑客松",
+    "内容核验",
+    "旧教程",
+    "证据库"
+  ],
+  "license": "MIT",
+  "private": true
+}

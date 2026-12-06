@@ -1,0 +1,21 @@
+.hero {
+  padding-top: clamp(30px, 4.5vw, 56px);
+  padding-bottom: 26px;
+  gap: clamp(22px, 4vw, 50px);
+}
+.hero h1 { font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; letter-spacing: -.05em; font-size: clamp(2.3rem, 4.4vw, 3.65rem); }
+.hero .sub { margin: 15px 0 19px; max-width: 28em; }
+.input-title { font-size: 1.2rem; margin: 0 0 9px; }
+.scope { color: var(--soft); font-size: .875rem; margin-top: 8px; }
+.scope summary { cursor: pointer; }
+.scope p { margin: 6px 0 0; }
+.scope a { white-space: nowrap; }
+.brand .tag { font-size: .875rem; }
+.nav .download-link { color: var(--forest); border-color: var(--line); background: var(--panel); }
+.finding-sources [data-copy-patch] { margin-top: 6px; }
+.article-pane { overflow-wrap: anywhere; }
+@media (max-width: 760px) {
+  .hero { padding-top: 24px; padding-bottom: 18px; gap: 20px; }
+  .hero h1 { font-size: clamp(1.95rem, 7vw, 2.6rem); }
+  .topbar .nav-btn { padding: 6px 8px; }
+}

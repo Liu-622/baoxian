@@ -1,0 +1,316 @@
+{
+ "product": "Obsidian",
+ "product_aliases": [
+  "obsidian",
+  "Obsidian",
+  "obsidian.md",
+  "黑曜石"
+ ],
+ "is_simulated": false,
+ "coverage_note": "证据库聚焦 Obsidian 的授权政策（个人/商业/非营利）、付费项目（Catalyst、Commercial、Sync、Publish）与价格。证据来自 obsidian.md 官方许可说明与定价页，链接可直接打开核对。",
+ "data_cutoff_date": "2026-11-19",
+ "evidence": [
+  {
+   "id": "ev_obsidian_license_free",
+   "title": "Obsidian 许可概览：个人、商业、非营利用途均免费（官方）",
+   "url": "https://obsidian.md/license",
+   "source_type": "官方许可说明（页面标注 Last updated February 20, 2025）",
+   "excerpt": "Free for everyone Obsidian is free for all purposes, including personal, commercial, and non-profit use.",
+   "excerpt_zh": "对所有人免费：Obsidian 可用于任何用途，包括个人、商业和非营利用途。",
+   "keywords": [
+    "授权",
+    "许可",
+    "license",
+    "商用",
+    "商业",
+    "commercial",
+    "免费",
+    "free",
+    "公司",
+    "工作",
+    "个人",
+    "非营利"
+   ],
+   "published_at": "2025-02-20",
+   "correction_note": "页面标注 Last updated February 20, 2025。原文来自 https://obsidian.md/license。",
+   "excerpt_type": "verbatim",
+   "excerpt_origin": "official_page",
+   "excerpt_zh_type": "translation",
+   "excerpt_zh_origin": "ours",
+   "collected_at": "2026-11-26",
+   "verified_at": "2026-11-26",
+   "effective_at": "2025-02-20",
+   "render_note": "该页为 JS 渲染，静态抓取取不到正文；本轮用浏览器渲染后核对。"
+  },
+  {
+   "id": "ev_obsidian_commercial_faq",
+   "title": "Obsidian 定价 FAQ：商用是否必须付费？答：不必（官方）",
+   "url": "https://obsidian.md/pricing",
+   "source_type": "官方定价页 FAQ（当前生效）",
+   "excerpt": "Do I have to pay for commercial use? No. You are not required to pay for a commercial license, however if you are using Obsidian for work in an organization we encourage you to purchase a commercial license to keep Obsidian independent and 100% user-supported.",
+   "excerpt_zh": "商用需要付费吗？不需要。并不强制购买商业授权；但在组织内用 Obsidian 工作时，我们鼓励购买，以支持 Obsidian 保持独立、完全由用户支持。",
+   "keywords": [
+    "商用",
+    "商业",
+    "commercial",
+    "付费",
+    "必须",
+    "强制",
+    "公司",
+    "组织",
+    "团队",
+    "工作",
+    "授权",
+    "许可"
+   ],
+   "correction_note": "原摘录在中途截断，本轮按页面补全到句末。",
+   "excerpt_type": "verbatim",
+   "excerpt_origin": "official_page",
+   "excerpt_zh_type": "translation",
+   "excerpt_zh_origin": "ours",
+   "collected_at": "2026-11-26",
+   "verified_at": "2026-11-26",
+   "published_at": "",
+   "effective_at": "",
+   "render_note": "该页为 JS 渲染，静态抓取取不到正文；本轮用浏览器渲染后核对。"
+  },
+  {
+   "id": "ev_obsidian_commercial_price",
+   "title": "Obsidian Commercial 许可：每用户每年 50 美元（官方定价）",
+   "url": "https://obsidian.md/pricing",
+   "source_type": "官方定价页（当前生效）",
+   "excerpt": "Commercial $50 USD Per user, per year",
+   "excerpt_zh": "商业授权：每用户每年 50 美元。",
+   "keywords": [
+    "50",
+    "美元",
+    "USD",
+    "commercial",
+    "商业",
+    "价格",
+    "每年",
+    "per year",
+    "许可",
+    "授权"
+   ],
+   "correction_note": "官网价格卡片实际写法，不含句号；原摘录把卡片文案重组成了句子。",
+   "excerpt_type": "verbatim",
+   "excerpt_origin": "official_page",
+   "excerpt_zh_type": "translation",
+   "excerpt_zh_origin": "ours",
+   "collected_at": "2026-11-26",
+   "verified_at": "2026-11-26",
+   "published_at": "",
+   "effective_at": "",
+   "render_note": "该页为 JS 渲染，静态抓取取不到正文；本轮用浏览器渲染后核对。"
+  },
+  {
+   "id": "ev_obsidian_catalyst",
+   "title": "Obsidian Catalyst 许可：一次性 25 美元（官方定价）",
+   "url": "https://obsidian.md/pricing",
+   "source_type": "官方定价页（当前生效）",
+   "excerpt": "Catalyst $25 USD One-time payment",
+   "excerpt_zh": "Catalyst：一次性支付 25 美元。",
+   "keywords": [
+    "25",
+    "美元",
+    "catalyst",
+    "一次性",
+    "beta",
+    "内测",
+    "徽章",
+    "价格",
+    "赞助"
+   ],
+   "correction_note": "官网价格卡片实际写法；原摘录把卡片文案重组成了句子。",
+   "excerpt_type": "verbatim",
+   "excerpt_origin": "official_page",
+   "excerpt_zh_type": "translation",
+   "excerpt_zh_origin": "ours",
+   "collected_at": "2026-11-26",
+   "verified_at": "2026-11-26",
+   "published_at": "",
+   "effective_at": "",
+   "render_note": "该页为 JS 渲染，静态抓取取不到正文；本轮用浏览器渲染后核对。"
+  },
+  {
+   "id": "ev_obsidian_sync_price",
+   "title": "Obsidian Sync 价格：每用户每月 4 美元起（官方定价）",
+   "url": "https://obsidian.md/pricing",
+   "source_type": "官方定价页（当前生效）",
+   "excerpt": "Sync $4 USD Per user, per month, billed annually",
+   "excerpt_zh": "Sync：每用户每月 4 美元，按年计费（年付折算价）。",
+   "keywords": [
+    "sync",
+    "同步",
+    "价格",
+    "4",
+    "5",
+    "美元",
+    "每月",
+    "订阅",
+    "加密",
+    "多设备"
+   ],
+   "correction_note": "年付款 $4/月，月付款 $5/月，两者不可混用；原摘录把两档拼成一句。",
+   "excerpt_type": "verbatim",
+   "excerpt_origin": "official_page",
+   "excerpt_zh_type": "translation",
+   "excerpt_zh_origin": "ours",
+   "collected_at": "2026-11-26",
+   "verified_at": "2026-11-26",
+   "published_at": "",
+   "effective_at": "",
+   "render_note": "该页为 JS 渲染，静态抓取取不到正文；本轮用浏览器渲染后核对。"
+  },
+  {
+   "id": "ev_obsidian_free_core",
+   "title": "Obsidian 本体免费且无需注册（官方定价页）",
+   "url": "https://obsidian.md/pricing",
+   "source_type": "官方定价页（当前生效）",
+   "excerpt": "Free without limits. No sign-up required. No strings attached.",
+   "excerpt_zh": "免费且无限制，无需注册，没有附加条件。",
+   "keywords": [
+    "免费",
+    "free",
+    "注册",
+    "账号",
+    "sign-up",
+    "限制",
+    "无限",
+    "本体",
+    "下载"
+   ],
+   "excerpt_type": "verbatim",
+   "excerpt_origin": "official_page",
+   "excerpt_zh_type": "translation",
+   "excerpt_zh_origin": "ours",
+   "collected_at": "2026-11-26",
+   "verified_at": "2026-11-26",
+   "published_at": "",
+   "effective_at": "",
+   "render_note": "该页为 JS 渲染，静态抓取取不到正文；本轮用浏览器渲染后核对。"
+  }
+ ],
+ "rules": [
+  {
+   "id": "rule_obsidian_commercial",
+   "match_any": [
+    "商用.{0,12}(必须|需要|要).{0,8}(付费|购买|买)",
+    "公司.{0,10}用.{0,10}(必须|需要).{0,8}(付费|购买)",
+    "商业.{0,8}授权.{0,8}(必须|需要)",
+    "工作.{0,10}场景.{0,10}付费",
+    "商用.{0,6}收费"
+   ],
+   "require_terms": [
+    [
+     "商用",
+     "商业",
+     "公司",
+     "组织",
+     "工作"
+    ]
+   ],
+   "status": "confirmed_change",
+   "evidence_ids": [
+    "ev_obsidian_license_free",
+    "ev_obsidian_commercial_faq"
+   ],
+   "conclusion": "已确认变化。按官方许可说明（2025-02-20 更新）与定价页 FAQ，Obsidian 现在**对一切用途免费，包括商业用途**；商业许可是「可选的支持性付费」，不是强制要求。旧教程里「公司/商用必须购买授权」的说法已不成立。",
+   "impact": "你在公司里用 Obsidian 记笔记不需要先买授权，可以直接使用。官方鼓励（但不强制）组织用户购买 Commercial 许可以支持开发。",
+   "affected_users": "所有在组织/商业场景使用的用户",
+   "revision": {
+    "revised": "Obsidian 对一切用途免费，**包括商业用途**——在公司里使用无需购买授权（官方许可说明，2025-02 更新）。如果你所在组织愿意支持开发，可以**自愿**购买 Commercial 许可（每用户每年 50 美元），但这不是使用前提。",
+    "open_questions": []
+   }
+  },
+  {
+   "id": "rule_obsidian_commercial_price",
+   "match_any": [
+    "50\\s?(美元|美金|USD|\\$)",
+    "\\$\\s?50",
+    "每年.{0,8}50"
+   ],
+   "require_terms": [
+    [
+     "commercial",
+     "商业",
+     "商用",
+     "授权",
+     "许可"
+    ]
+   ],
+   "status": "still_supported",
+   "evidence_ids": [
+    "ev_obsidian_commercial_price",
+    "ev_obsidian_commercial_faq"
+   ],
+   "conclusion": "当前证据仍支持（价格数字正确），但要注意性质已变：Commercial 许可确实是每用户每年 50 美元，不过它现在属于**自愿支持**，而非商用的强制门槛。",
+   "impact": "如果原文只是介绍价格，数字仍然准确；但如果原文暗示「商用必须交这 50 美元」，那部分已不正确。",
+   "affected_users": "商业场景用户",
+   "revision": {
+    "revised": "Commercial 许可为每用户每年 50 美元——这是**自愿**支持开发的选项，而不是商用的必要条件（商用本身免费）。",
+    "open_questions": []
+   }
+  },
+  {
+   "id": "rule_obsidian_sync",
+   "match_any": [
+    "sync.{0,20}(价格|收费|美元|\\$|每月)",
+    "同步.{0,14}(收费|付费|美元|\\$|每月)",
+    "\\$\\s?(4|5|8|10).{0,14}(sync|同步)"
+   ],
+   "require_terms": [
+    [
+     "sync",
+     "同步"
+    ]
+   ],
+   "status": "conditional_change",
+   "evidence_ids": [
+    "ev_obsidian_sync_price"
+   ],
+   "conclusion": "部分条件下变化。当前官方价格为：按年付费每用户每月 4 美元，按月付费每月 5 美元。如果原文写的是旧价（如 8 美元/月）或没区分年付月付，需要更新。",
+   "impact": "实际花费取决于你选年付还是月付；按年付更便宜。请以官方定价页当前数字为准。",
+   "affected_users": "使用 Obsidian Sync 的用户，价格随年付/月付不同",
+   "revision": {
+    "revised": "Obsidian Sync 为可选付费服务：**按年付费每用户每月 4 美元，按月付费每月 5 美元**，支持多设备同步与端到端加密（截至 2026-11，请以官方定价页为准）。",
+    "open_questions": []
+   }
+  },
+  {
+   "id": "rule_obsidian_free",
+   "match_any": [
+    "本体.{0,8}免费",
+    "免费.{0,8}(下载|使用)",
+    "无需.{0,6}注册",
+    "不用.{0,6}注册",
+    "免费.{0,6}无限制"
+   ],
+   "require_terms": [
+    [
+     "免费",
+     "注册"
+    ]
+   ],
+   "status": "still_supported",
+   "evidence_ids": [
+    "ev_obsidian_free_core"
+   ],
+   "conclusion": "当前证据仍支持。Obsidian 本体仍然免费、无功能限制、无需注册账号，与原文一致。",
+   "impact": "原文这条建议今天仍然适用，可以直接下载使用。",
+   "affected_users": "所有用户",
+   "revision": null
+  }
+ ],
+ "verified_at": "2026-11-26",
+ "verification_method": "obsidian.md 为 JS 渲染页，静态 HTTP 抓不到正文。本轮用浏览器实际渲染后读取文本，再逐字核对 excerpt。",
+ "field_legend": {
+  "excerpt": "官方页面逐字原文（verbatim）",
+  "excerpt_zh": "我们对原文的中文翻译，不是官方中文文案",
+  "collected_at": "抓取日期",
+  "verified_at": "逐字核对日期",
+  "published_at": "官方页面发布日期（页面有标注时才填）",
+  "effective_at": "该说法开始生效的日期（无明确说明时留空或同发布日）"
+ }
+}

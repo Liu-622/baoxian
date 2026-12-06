@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    body{width:280px;margin:0;padding:16px;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;color:#23201b;background:#faf8f4;}
+    .logo{font-size:18px;font-weight:800;letter-spacing:2px;background:linear-gradient(transparent 62%,#fdf3dd 62%);padding:0 4px;}
+    p{font-size:12.5px;color:#5f574c;line-height:1.6;}
+    label{display:block;font-size:12px;font-weight:600;margin:12px 0 5px;}
+    input{width:100%;box-sizing:border-box;border:1px solid #e9e2d6;border-radius:8px;padding:8px 10px;font-size:13px;}
+    button{margin-top:12px;width:100%;background:#23201b;color:#fff;border:none;border-radius:8px;padding:9px;font-size:13px;font-weight:600;cursor:pointer;}
+    .status{margin-top:10px;font-size:12px;padding:8px 10px;border-radius:8px;display:none;}
+    .ok{background:#e8f5ec;color:#2e7d55;border:1px solid #bfe2cc;display:block;}
+    .err{background:#fbeae4;color:#b4452e;border:1px solid #f0c6b7;display:block;}
+    .hint{font-size:11.5px;color:#7a7267;margin-top:10px;line-height:1.6;}
+  </style>
+</head>
+<body>
+  <div class="logo">保鲜</div>
+  <p>在知乎回答页点右下角「核验这篇」浮标即可就地核验。核验由本地「保鲜」服务提供。</p>
+  <label>保鲜服务地址</label>
+  <input id="apiBase" type="text" placeholder="http://127.0.0.1:8731" />
+  <button id="saveBtn">保存并测试连接</button>
+  <div class="status" id="status"></div>
+  <div class="hint">服务未启动？在项目目录运行 <code>node server/index.js</code>，把终端打印的地址填到上面。</div>
+  <script src="popup.js"></script>
+</body>
+</html>

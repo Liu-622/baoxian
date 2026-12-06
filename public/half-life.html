@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>知识半衰期 · 保鲜</title>
+<style>
+  :root{
+    --ink:#1f2937; --muted:#6b7280; --faint:#9aa4b2; --line:#e8ecf1;
+    --paper:#fbfaf7; --card:#ffffff;
+    --hot:#b4452e; --warm:#c47f0c; --ok:#2e7d55; --blue:#175199;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; padding:0 40px 80px; background:var(--paper); color:var(--ink);
+    font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .topbar{display:flex;align-items:center;gap:14px;padding:18px 0;border-bottom:1px solid var(--line);margin-bottom:44px;}
+  .topbar .logo{background:#175199;color:#fff;font-weight:800;border-radius:6px;padding:3px 10px;font-size:14px;text-decoration:none;}
+  .topbar .tag{font-size:12.5px;color:var(--faint);}
+  .topbar nav{margin-left:auto;display:flex;gap:18px;}
+  .topbar nav a{font-size:13px;color:#456278;text-decoration:none;}
+  .topbar nav a:hover{color:var(--blue);}
+
+  .wrap{max-width:920px;margin:0 auto;}
+  .eyebrow{font-size:12px;letter-spacing:.18em;color:var(--faint);text-transform:uppercase;}
+  h1{font-size:30px;line-height:1.35;margin:10px 0 12px;font-weight:800;letter-spacing:-.01em;}
+  .lede{font-size:15px;line-height:1.85;color:#4b5563;margin:0;max-width:720px;}
+  .formula{
+    display:inline-block;margin-top:18px;padding:10px 16px;background:#eef4fc;color:#24425e;
+    border-radius:8px;font-size:14px;font-family:ui-monospace,Menlo,Consolas,monospace;
+  }
+
+  .panel{margin-top:34px;background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:14px 30px 20px;box-shadow:0 1px 2px rgba(16,24,40,.04);}
+
+  .hl-row{padding:16px 0;border-bottom:1px dashed #eef1f4;}
+  .hl-row:last-child{border-bottom:none;}
+  .hl-top{display:grid;grid-template-columns:132px 1fr 64px;gap:14px;align-items:center;}
+  .hl-name{font-size:13.5px;font-weight:600;}
+  .hl-track{position:relative;height:16px;background:#f3f5f8;border-radius:8px;overflow:hidden;}
+  .hl-track i{display:block;height:100%;border-radius:8px;background:linear-gradient(90deg,#cfe0f5,#8fb6e0);}
+  .hl-row:nth-child(1) .hl-track i,
+  .hl-row:nth-child(2) .hl-track i,
+  .hl-row:nth-child(3) .hl-track i{background:linear-gradient(90deg,#f3c9bc,#d9714f);}
+  .hl-row:nth-child(4) .hl-track i{background:linear-gradient(90deg,#f7dfae,#dd9a2a);}
+  .hl-val{font-size:13px;font-weight:700;text-align:right;color:#374151;}
+  .hl-why{grid-column:1 / -1;margin:8px 0 0 146px;font-size:12.5px;line-height:1.8;color:#5b6675;}
+
+  .take{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:34px;}
+  .take div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 18px;}
+  .take h3{margin:0 0 6px;font-size:13.5px;}
+  .take p{margin:0;font-size:12.5px;line-height:1.75;color:#5b6675;}
+
+  footer{margin-top:34px;font-size:12px;color:var(--faint);line-height:1.8;}
+  @media(max-width:720px){
+    body{padding:0 18px 60px;}
+    .hl-top{grid-template-columns:96px 1fr 52px;gap:8px;}
+    .hl-why{margin-left:0;}
+    .take{grid-template-columns:1fr;}
+  }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a class="logo" href="/">保鲜</a>
+  <span class="tag">旧教程就地核验</span>
+  <nav>
+    <a href="/">点查原句</a>
+    <a href="/">整篇核验</a>
+    <a href="/half-life.html">知识半衰期</a>
+  </nav>
+</header>
+
+<div class="wrap">
+  <div class="eyebrow">保鲜 · 可解释性</div>
+  <h1>不同领域，知识掉一半的时间不一样</h1>
+  <p class="lede">
+    给内容打一个"过期了"的标签很容易，难的是说清凭什么。所以我们不给玄学分数：
+    每一项的失效权重，都由它所在领域的半衰期算出来——而每个半衰期，下面都写了为什么取这个值。
+  </p>
+  <div class="formula">保鲜度 = 100 × 2<sup>−已过月数 ÷ 领域半衰期</sup>。经过一个半衰期为 50 分，再过一个为 25 分。</div>
+
+  <div class="panel" id="chart"></div>
+
+  <div class="take">
+    <div><h3>为什么价格比数码更短</h3><p>数码的 2 年指硬件代际；价格 12 个月是因为改价、调额度不需要任何技术理由，随时发生。</p></div>
+    <div><h3>为什么没有来源就不判红</h3><p>置信度进公式。没读到当年的原始来源，这一项贡献为 0，状态只能是"暂未核实"，不许标红。</p></div>
+    <div><h3>为什么只判两类句子</h3><p>硬事实判失效，软事实判"可能已变"。个人经验只标样本时间，观点和预测不判对错。</p></div>
+    <div><h3>同一句话，两种命运</h3><p>"过了 2 年"对价格是重灾（权重 1.0），对常识几乎无损（权重 0.2）——所以不能给所有句子一个统一的过期阈值。</p></div>
+  </div>
+
+  <footer>半衰期是量级估计，用来比较与解释，不是精确测量。数值调整只需改一处：<code>server/time-reading.js</code> 的 HALF_LIFE_MONTHS。</footer>
+</div>
+
+<script src="/half-life.js"></script>
+<script>
+  BX_HALFLIFE.render(document.getElementById('chart'));
+</script>
+</body>
+</html>

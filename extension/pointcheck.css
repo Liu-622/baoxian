@@ -1,0 +1,218 @@
+/* pointcheck.css —— 点查模式与单句浮窗
+   原则：不推动正文、不遮住整篇、窄屏走底部面板 */
+
+/* ---------- 点查模式：正文可点的视觉暗示 ---------- */
+html.bx-pc-on .RichText,
+html.bx-pc-on .Post-RichText,
+html.bx-pc-on .RichContent-inner {
+  cursor: text;
+}
+html.bx-pc-on .RichText p:hover,
+html.bx-pc-on .RichContent-inner p:hover {
+  background: rgba(255, 214, 102, .12);
+}
+
+/* 入口条：固定在右下，避开知乎自己的操作栏 */
+#bx-bar {
+  position: fixed;
+  right: 18px;
+  /* 与整篇浮标（bottom:24px，高约 52px）留出安全间距，避免热区重叠 */
+  bottom: 92px;
+  z-index: 2147483500;
+  font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+.bx2-bar-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 14px;
+  border-radius: 999px;
+  border: 1px solid #e6ddcd;
+  background: #fffdf8;
+  color: #3a332a;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 3px 14px rgba(60, 45, 20, .13);
+  transition: background .16s, color .16s, border-color .16s;
+}
+.bx2-bar-btn:hover { background: #fff6e4; }
+.bx2-bar-ico { color: #b58a2b; font-size: 12px; }
+#bx-bar.on .bx2-bar-btn {
+  background: #23201b;
+  color: #fdf6e8;
+  border-color: #23201b;
+}
+#bx-bar.on .bx2-bar-ico { color: #f5c451; }
+
+/* ---------- 当前高亮 ---------- */
+.bx-pc-hl {
+  background: #fff0c2;
+  box-shadow: inset 0 -2px 0 #e8b93c;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+/* ---------- 单句浮窗 ---------- */
+.bx-tip2 {
+  position: fixed;
+  z-index: 2147483200;
+  width: 340px;
+  max-width: calc(100vw - 24px);
+  background: #fffdf8;
+  border: 1px solid #e8dfcf;
+  border-radius: 12px;
+  box-shadow: 0 8px 28px rgba(50, 38, 15, .18);
+  font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 13px;
+  color: #2b2520;
+  padding: 11px 13px 10px;
+  opacity: 0;
+  transform: translateY(4px);
+  pointer-events: none;
+  transition: opacity .14s ease, transform .14s ease;
+  line-height: 1.5;
+}
+.bx-tip2.show { opacity: 1; transform: none; pointer-events: auto; }
+
+/* 窄屏：底部面板 */
+.bx-tip2.bottom {
+  left: 8px !important;
+  right: 8px;
+  top: auto !important;
+  bottom: 8px;
+  width: auto;
+  max-height: 56vh;
+  overflow-y: auto;
+}
+
+/* 头部：状态 + 来源模式 + 关闭 */
+.bx2-head { display: flex; align-items: center; gap: 7px; margin-bottom: 6px; }
+.bx2-status {
+  display: inline-flex; align-items: center; gap: 5px;
+  font-size: 12px; font-weight: 700; letter-spacing: .2px;
+}
+.bx2-status i { width: 7px; height: 7px; border-radius: 50%; display: inline-block; }
+.bx2-status.still_supported { color: #2c7a52; }
+.bx2-status.still_supported i { background: #34a06a; }
+.bx2-status.confirmed_change { color: #b4442b; }
+.bx2-status.confirmed_change i { background: #c9553a; }
+.bx2-status.conditional_change { color: #8a6a14; }
+.bx2-status.conditional_change i { background: #c79b22; }
+.bx2-status.insufficient_evidence { color: #6d665c; }
+.bx2-status.insufficient_evidence i { background: #a8a196; }
+
+.bx2-mode {
+  font-size: 10.5px; padding: 1px 6px; border-radius: 999px;
+  border: 1px solid #ece4d6; color: #7d7365; font-weight: 500;
+}
+.bx2-mode.live { border-color: #bfe2cc; color: #2c7a52; background: #f2faf5; }
+.bx2-mode.cache { border-color: #dfd3bd; color: #8a7a58; background: #faf6ec; }
+
+.bx2-x {
+  margin-left: auto; border: none; background: none; cursor: pointer;
+  color: #a49a8a; font-size: 13px; padding: 2px 4px; border-radius: 4px;
+}
+.bx2-x:hover { background: #f2ece0; color: #5a5245; }
+
+/* 结论：一句话，主视觉 */
+.bx2-concl {
+  font-size: 14.5px;
+  font-weight: 600;
+  line-height: 1.45;
+  color: #211d18;
+  margin-bottom: 5px;
+  word-break: break-word;
+}
+.bx2-cond, .bx2-sent {
+  font-size: 12px; color: #6f665a; margin-bottom: 4px;
+  word-break: break-word;
+}
+
+/* 条件追问 */
+.bx2-ask { margin: 7px 0 4px; padding-top: 7px; border-top: 1px dashed #eee5d5; }
+.bx2-q { font-size: 12px; color: #5c5346; margin-bottom: 5px; }
+.bx2-opts { display: flex; flex-wrap: wrap; gap: 5px; }
+.bx2-opt {
+  font-size: 12px; padding: 4px 10px; border-radius: 999px;
+  border: 1px solid #ded4c3; background: #fff; color: #342e26;
+  cursor: pointer; font-weight: 500;
+}
+.bx2-opt:hover { background: #fff5e0; border-color: #d7c39a; }
+.bx2-opt.ghost { color: #8a8172; }
+
+/* 两个独立主张 */
+.bx2-multi { margin: 6px 0; padding: 7px 9px; background: #fbf7ee; border-radius: 8px; }
+.bx2-mh { font-size: 11.5px; font-weight: 700; color: #7a6a4a; margin-bottom: 4px; }
+.bx2-mi { font-size: 12px; color: #4c453a; margin-top: 3px; line-height: 1.45; }
+
+/* 底部来源摘要 */
+.bx2-foot { margin-top: 7px; padding-top: 7px; border-top: 1px solid #f0e9dc; }
+.bx2-src {
+  border: none; background: none; padding: 0; cursor: pointer;
+  color: #3d6b8e; font-size: 12px; text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.bx2-src:hover { color: #27506e; }
+.bx2-nosrc { font-size: 11.5px; color: #8a8172; }
+.bx2-why { margin-top: 6px; font-size: 11px; line-height: 1.5; color: #9a9080;
+  overflow-wrap: anywhere; }
+.bx2-retry { margin-top: 8px; padding: 4px 10px; font-size: 12px; border: 1px solid #e2d8c4;
+  background: #fffdf7; color: #6b5f48; border-radius: 6px; cursor: pointer; font-family: inherit; }
+.bx2-retry:hover { background: #f7f1e3; }
+
+/* 依据详情 */
+.bx2-detail { margin-top: 7px; max-height: 260px; overflow-y: auto; }
+.bx2-ev { padding: 7px 0; border-top: 1px dashed #f0e8d9; }
+.bx2-ev:first-child { border-top: none; }
+.bx2-ev-t { font-size: 12px; font-weight: 600; color: #3d6b8e; text-decoration: none; display: block; }
+.bx2-ev-t:hover { text-decoration: underline; }
+.bx2-ev-q {
+  font-size: 12px; color: #443c31; margin-top: 3px;
+  padding-left: 8px; border-left: 2px solid #ecdfc4;
+  word-break: break-word;
+}
+.bx2-ev-m { font-size: 11px; color: #948a79; margin-top: 3px; }
+
+.bx2-rev { margin-top: 8px; padding-top: 7px; border-top: 1px dashed #f0e8d9; }
+.bx2-rev-h { font-size: 11.5px; font-weight: 700; color: #6b5f48; }
+.bx2-rev-t { font-size: 12.5px; color: #2f2922; margin: 3px 0 6px; line-height: 1.5; }
+.bx2-copy {
+  font-size: 12px; padding: 4px 10px; border-radius: 6px;
+  border: 1px solid #ded4c3; background: #fff; cursor: pointer; color: #342e26;
+}
+.bx2-copy:hover { background: #fff5e0; }
+
+.bx2-cond-list { font-size: 12px; color: #4c453a; line-height: 1.6; }
+
+/* 长英文路径 / 官标题不溢出 */
+.bx2-ev-q, .bx2-rev-t, .bx2-concl { overflow-wrap: anywhere; }
+
+/* ---------- 轻提示 ---------- */
+#bx-hint {
+  position: fixed; left: 50%; bottom: 26px; transform: translate(-50%, 8px);
+  background: #23201b; color: #fdf6e8; font-size: 12.5px;
+  padding: 8px 15px; border-radius: 999px; z-index: 2147483500;
+  opacity: 0; pointer-events: none; transition: opacity .18s, transform .18s;
+  font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+#bx-hint.show { opacity: 1; transform: translate(-50%, 0); }
+/* 长条件折叠：条件是结论前提，不能因为太长就整段消失 */
+.bx2-cond.fold{display:block;}
+.bx2-cond .bx2-more{border:none;background:none;color:#a0641a;font-size:12px;
+  padding:0 0 0 4px;cursor:pointer;text-decoration:underline;}
+.bx2-cond.fold .bx2-cond-t{color:#6f665a;}
+
+/* 失败重试分两档：可改字的「换个说法」/ 已确定态的「重新核验」 */
+.bx2-retry.quiet{background:#fffdf8;color:#5c5346;border-color:#e6ddcd;}
+
+/* 换个说法：让用户真的改字，而不是拿原句再点一次 */
+.bx2-reword{margin-top:8px;padding:10px;border:1px dashed #e2d7c2;border-radius:10px;background:#fffdf8;}
+.bx2-rw-l{display:block;font-size:12px;color:#6f665a;margin-bottom:6px;}
+.bx2-rw-i{width:100%;box-sizing:border-box;border:1px solid #e6ddcd;border-radius:8px;
+  padding:8px 10px;font-size:13.5px;line-height:1.6;resize:vertical;font-family:inherit;}
+.bx2-rw-go{margin-top:6px;border:1px solid #23201b;background:#23201b;color:#fdf6e8;
+  font-size:12.5px;padding:6px 14px;border-radius:999px;cursor:pointer;}
+
+/* 调试信息收进展开层 */
+.bx2-meta,.bx2-metabox{font-size:11.5px;color:#8d8477;line-height:1.7;margin-top:6px;}

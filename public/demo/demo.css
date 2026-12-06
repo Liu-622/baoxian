@@ -1,0 +1,68 @@
+:root {
+  color-scheme: light;
+  font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+  color: #202a23;
+  background: #f5f5ef;
+  --green: #234e37;
+  --line: #d7dfd4;
+  --muted: #526356;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; line-height: 1.65; }
+a { color: var(--green); text-underline-offset: .22em; }
+button { font: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid #438951; outline-offset: 3px; }
+.wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+.bar { border-bottom: 1px solid var(--line); }
+.bar-inner, .end { min-height: 70px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.brand { display: inline-flex; align-items: center; gap: 9px; color: #202a23; font-weight: 800; text-decoration: none; }
+.mark { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 8px; color: white; background: var(--green); }
+nav { display: flex; flex-wrap: wrap; gap: 20px; font-size: .9rem; }
+.intro { padding: 46px 0 25px; }
+h1, h2, p, dl, blockquote { margin: 0; }
+h1 { font-size: clamp(2.2rem, 5.1vw, 4.3rem); line-height: 1.16; letter-spacing: -.055em; }
+.intro p { margin-top: 18px; font-size: 1.06rem; color: var(--muted); }
+.case-picker, .actions { display: flex; gap: 9px; flex-wrap: wrap; }
+.case-picker button, .actions button, .patch button { padding: 8px 13px; border-radius: 8px; border: 1px solid #bacbbb; background: #fff; color: #234e37; }
+.case-picker [aria-pressed="true"] { color: white; background: var(--green); border-color: var(--green); }
+.mode, .provenance, .source, .eyebrow { font-size: .875rem; color: var(--muted); }
+.mode { margin: 13px 0 8px; }
+.reading { display: grid; grid-template-columns: 1.15fr 1fr; align-items: stretch; gap: 14px; }
+.paper, .empty, .finding, .prose { border: 1px solid var(--line); border-radius: 16px; padding: clamp(20px, 3vw, 34px); }
+.paper, .prose { background: white; }
+.paper h2, .finding h2 { font-size: clamp(1.35rem, 2.4vw, 1.95rem); line-height: 1.36; margin: 6px 0 8px; }
+.paper blockquote { margin: 20px 0 13px; }
+.claim { border: 0; border-radius: 5px; padding: 8px 10px; background: #faedb7; color: #342e1e; text-align: left; font-size: 1.08rem; line-height: 1.65; text-decoration: underline; text-decoration-style: dotted; text-underline-offset: .27em; overflow-wrap: anywhere; }
+.claim:hover, .claim[aria-expanded="true"] { background: #f3db83; }
+.empty, .finding { height: 100%; }
+.empty { min-height: 230px; display: grid; align-content: center; background: #eaf0e6; }
+.empty p { color: var(--muted); }
+.cursor { font-size: 1.5rem; color: var(--green); }
+.empty h2 { font-size: 1.14rem; }
+.finding { background: #edf5eb; border-color: #c1d6bf; }
+.badge { font-size: .875rem; color: var(--green); font-weight: 750; }
+.diff { display: grid; gap: 8px; margin: 14px 0 18px; }
+.diff div { display: grid; grid-template-columns: max-content 1fr; gap: 12px; }
+dt { color: var(--green); font-weight: 750; }
+dd { margin: 0; }
+.primary { border-radius: 8px; padding: 8px 13px; background: var(--green); color: white; text-decoration: none; display: inline-block; }
+.patch { margin-top: 16px; }
+.patch label { display: block; }
+.patch textarea { width: 100%; font: inherit; padding: 8px; margin: 6px 0; color: #202a23; border: 1px solid #bacbbb; border-radius: 6px; }
+.end { justify-content: flex-start; margin: 20px 0; flex-wrap: wrap; }
+.end p { color: var(--muted); }
+.prose { margin: 24px 0; overflow-wrap: anywhere; }
+.prose h1 { font-size: clamp(1.9rem, 5vw, 3rem); margin-bottom: 12px; }
+.prose h2 { font-size: 1.25rem; margin: 18px 0 8px; }
+.prose p { margin: 8px 0; }
+.table-scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; min-width: 720px; text-align: left; }
+th, td { padding: 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+@media (max-width: 690px) {
+  .wrap { width: calc(100% - 32px); }
+  .intro { padding-top: 30px; }
+  .reading { grid-template-columns: 1fr; }
+  .empty { min-height: 115px; }
+  .cursor, .wide { display: none; }
+}

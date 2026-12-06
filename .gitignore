@@ -1,0 +1,18 @@
+node_modules/
+.playwright-mcp/
+*.log
+_shot.png
+public/_test_*
+.DS_Store
+.env
+.env.*
+!.env.example
+baoxian-deploy.zip
+# 插件签名私钥：仅本机留存，绝不可交付或提交
+.kanshan-ext.pem
+.kanshan-extid.txt
+*.pem
+
+# 打包输出和本地验收结果
+dist/
+submission-audit.json

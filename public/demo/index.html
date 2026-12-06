@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="点查旧教程，看看今天该怎么做，再给原文补一条带出处的更新。">
+  <title>保鲜 · 这篇旧教程，今天还能照着做吗？</title>
+  <link rel="stylesheet" href="./demo.css">
+  <script src="./demo.js" defer></script>
+</head>
+<body>
+  <header class="bar">
+    <div class="wrap bar-inner">
+      <a href="./index.html" class="brand" aria-label="保鲜首页"><span class="mark" aria-hidden="true">保</span> 保鲜</a>
+      <nav aria-label="作品资料">
+        <a href="./audit.html">实测记录</a>
+        <a href="./install.html">插件安装</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="intro">
+      <h1>这篇旧教程，<br>今天还能照着做吗？</h1>
+      <p>点一下标出的旧说法，看看今天怎么做、规则何时变了。<br class="wide">有变化时，还能给原作者留一条带出处的更新。</p>
+    </section>
+
+    <section aria-label="旧教程点查体验">
+      <div class="case-picker" role="group" aria-label="选择体验案例">
+        <button type="button" data-case="license" aria-pressed="true">Obsidian 商业许可</button>
+        <button type="button" data-case="compose" aria-pressed="false">Docker Compose 安装</button>
+      </div>
+      <p class="mode">历史核验 · 2026 年 12 月 6 日核对来源</p>
+      <div class="reading">
+        <article class="paper" aria-labelledby="caseTitle">
+          <p class="eyebrow" id="scenario">三人团队准备选笔记软件</p>
+          <h2 id="caseTitle">还需要买商业许可吗？</h2>
+          <p class="provenance" id="byline">MicroSharpAnt · 2022 年 12 月 26 日 · V2EX</p>
+          <blockquote>
+            <button id="claim" class="claim" type="button" aria-controls="finding" aria-expanded="false">对于那些拥有两名及以上员工的公司或组织，以商业目的使用 Obsidian 的话，则需要购买商用许可证。</button>
+          </blockquote>
+          <p class="source"><a id="original" href="https://v2ex.com/t/904698" target="_blank" rel="noopener noreferrer">打开原帖</a></p>
+        </article>
+        <div class="result-region">
+          <section id="placeholder" class="empty" aria-label="点查提示">
+            <span class="cursor" aria-hidden="true">↖</span>
+            <h2>点击标出的旧说法</h2>
+            <p>查看核验结果、出处和作者补注。</p>
+          </section>
+          <section id="finding" class="finding" tabindex="-1" aria-labelledby="verdict" hidden>
+            <p id="badge" class="badge"></p>
+            <h2 id="verdict"></h2>
+            <dl class="diff">
+              <div><dt id="beforeLabel">当时</dt><dd id="before"></dd></div>
+              <div><dt>今天</dt><dd id="after"></dd></div>
+            </dl>
+            <div class="actions">
+              <a id="evidence" class="primary" target="_blank" rel="noopener noreferrer">查看变更公告</a>
+              <button type="button" id="patchButton" aria-controls="patch" aria-expanded="false">复制作者补注</button>
+            </div>
+            <div id="patch" class="patch" hidden>
+              <label for="patchText">可追加在原句后的补注</label>
+              <textarea id="patchText" readonly rows="4" spellcheck="false"></textarea>
+              <span id="feedback" role="status"></span>
+            </div>
+          </section>
+        </div>
+      </div>
+      <noscript><p>请启用 JavaScript 后点击旧说法体验核验卡片。</p></noscript>
+    </section>
+    <footer class="end">
+      <p>在知乎原页核验自己的教程</p>
+      <a href="./install.html">获取浏览器插件</a>
+    </footer>
+  </main>
+</body>
+</html>
